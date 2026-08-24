@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "@babel/traverse": "^7.23.2",
+    "nanoid": "^6.0.1",
     "pinia": "^2.0.30",
     "vue": "^3.2.45",
     "vue-loader": "^17.0.1",
