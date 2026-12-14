@@ -33,6 +33,7 @@
     "vitest": "^4.1.0"
   },
   "overrides": {
-    "minimatch": "10.2.4"
+    "minimatch": "10.2.4",
+    "cross-spawn": "^7.1.1"
   }
 }
